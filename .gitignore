@@ -1,0 +1,44 @@
+# ─── Sensitive / private data — NEVER commit real expense data ───
+inbox/
+output/
+logs/
+*.jsonl
+
+# Real expense documents and extracted data
+**/report_data.json
+**/receipts_data.json
+**/expense_audit_report.md
+_daily_summary_*.md
+
+# Common document/image types that would be real expense data if present
+# (commented out by default — uncomment if you keep sample data in the repo root)
+# *.pdf
+# *.jpg
+# *.jpeg
+# *.png
+
+# ─── Python ───
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+venv/
+.venv/
+env/
+ENV/
+
+# ─── IDE / OS ───
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# ─── Local config overrides (if you add a personal config later) ───
+config_local.py
+.env
